@@ -1,0 +1,73 @@
+/* GLOBAL RESET & BODY SETTINGS */
+body {
+  background-color: #0f172a; /* Dark Navy Blue (Modern Look) */
+  color: #f8fafc; /* Off-White Text */
+  font-family: "Inter", "Segoe UI", sans-serif;
+  margin: 0;
+  height: 100vh; /* Full Viewport Height */
+  display: flex;
+  justify-content: center; /* Center Horizontally */
+  align-items: center; /* Center Vertically */
+}
+
+/* PROFILE CARD DESIGN */
+.profile-card {
+  background-color: #1e293b; /* Slightly lighter blue */
+  padding: 2.5rem;
+  border-radius: 16px; /* Rounded corners */
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); /* Soft Shadow */
+  max-width: 400px;
+  border: 1px solid #334155; /* Thin border */
+}
+
+/* TYPOGRAPHY */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #38bdf8; /* Light Blue for Name */
+}
+
+.subtitle {
+  color: #94a3b8; /* Grayish text */
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  margin-bottom: 2rem;
+}
+
+/* SKILLS TAGS */
+.tag {
+  background-color: #334155;
+  color: #67e8f9; /* Cyan text */
+  padding: 6px 12px;
+  border-radius: 20px; /* Pill shape */
+  font-size: 0.85rem;
+  margin: 4px;
+  display: inline-block;
+  border: 1px solid #475569;
+}
+
+/* BUTTON DESIGN */
+.action-btn {
+  margin-top: 1.5rem; /* Space from top */
+  padding: 10px 20px;
+  background-color: #38bdf8; /* Light blue background */
+  color: #0f172a; /* Dark text color */
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer; /* Change cursor to pointer on hover */
+  transition: transform 0.2s; /* Smooth transition duration */
+}
+
+.action-btn:hover {
+  transform: scale(1.05); /* Scale up by 5% on hover */
+  background-color: #7dd3fc; /* Slightly lighter blue */
+}
