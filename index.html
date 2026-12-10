@@ -3,35 +3,105 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio | Full-Stack Developer</title>
+    <title>Dalida Ceren Güney | AI Automation & Integration</title>
+    <meta
+      name="description"
+      content="Final-year MIS student building API integrations, workflow automations and Python backends."
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="main-container">
-      <div class="profile-card">
-        <h1>Hello, I'm Dalida 👋</h1>
-        <p class="subtitle">MIS Student & Future Full-Stack Developer</p>
-        <p class="description">
-          Building scalable web applications with React & Node.js. Passionate
-          about clean code and remote work.
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">AI Automation &amp; Integration</p>
+        <h1>Dalida Ceren Güney</h1>
+        <p class="lead">
+          Final-year Management Information Systems student at Haliç University
+          (graduating July 2027). I build API integrations, workflow automations
+          and Python backends, and I'm now focusing on connecting LLMs to real
+          business processes.
         </p>
+        <nav class="links" aria-label="Contact links">
+          <a href="mailto:dalidaguneyy@gmail.com">Email</a>
+          <a href="https://github.com/dalidaguney">GitHub</a>
+          <a href="https://www.linkedin.com/in/dalida-ceren-g%C3%BCney-a312062b5/">LinkedIn</a>
+        </nav>
+        <p class="status">Open to entry-level roles · Istanbul, remote or hybrid</p>
+      </header>
 
-        <div class="skills-section">
-          <span class="tag">JavaScript</span>
-          <span class="tag">React.js</span>
-          <span class="tag">Node.js</span>
-          <span class="tag">Python</span>
-        </div>
-      </div>
-    </div>
+      <section aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Help Desk Issue Tracker API</h3>
+            <a href="https://github.com/dalidaguney/help-desk-issue-tracker">Code</a>
+          </div>
+          <p>
+            REST API for tickets, users and comments with JWT authentication,
+            Argon2 password hashing and role-based access. Automated tests run in
+            GitHub Actions on every push; ships as a non-root Docker image.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>pytest</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Cloud Service Health Monitor</h3>
+            <a href="https://github.com/dalidaguney/cloud-service-health-monitor">Code</a>
+          </div>
+          <p>
+            Checks website and API availability, measures response time and stores
+            every result in SQLite. The API blocks requests to private and internal
+            addresses (SSRF protection).
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>requests</li><li>SQLite</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Weather Dashboard</h3>
+            <a href="https://github.com/dalidaguney/weather-dashboard">Code</a>
+          </div>
+          <p>
+            Desktop app that calls the OpenWeatherMap API, parses JSON and handles
+            invalid input and network errors.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>Tkinter</li><li>REST API</li>
+          </ul>
+        </article>
+      </section>
+
+      <section aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <article class="card">
+          <div class="card-head">
+            <h3>IT-CRM Intern · Estevien Clinic International</h3>
+            <span class="date">Jul – Sep 2026</span>
+          </div>
+          <ul class="bullets">
+            <li>Built rule-based lead scoring and prioritization with Deluge functions in Zoho CRM.</li>
+            <li>Integrated WhatsApp messaging through a webhook with language-based templates.</li>
+            <li>Implemented referral API requests and response-to-field mapping for lead conversion.</li>
+            <li>Debugged workflows by tracing triggers, function logs and API logs across systems.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <ul class="tags">
+          <li>REST APIs</li><li>Webhooks</li><li>Workflow automation</li><li>Python</li>
+          <li>FastAPI</li><li>SQL</li><li>Zoho CRM</li><li>Git &amp; GitHub</li><li>Docker</li>
+        </ul>
+      </section>
+
+      <footer class="footer">© 2026 Dalida Ceren Güney</footer>
+    </main>
   </body>
-</html>
-
-<div class="skills-section">
-                </div>
-            
-            <button id="contactBtn" class="action-btn">Hire Me 🚀</button>
-
-        </div> </div> <script src="script.js"></script>
-</body>
 </html>
