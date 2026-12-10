@@ -1,73 +1,162 @@
-/* GLOBAL RESET & BODY SETTINGS */
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --text: #1c1917;
+  --muted: #57534e;
+  --border: #e7e5e4;
+  --accent: #1d4ed8;
+  --tag-bg: #eef2ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0a09;
+    --surface: #1c1917;
+    --text: #f5f5f4;
+    --muted: #a8a29e;
+    --border: #292524;
+    --accent: #93c5fd;
+    --tag-bg: #1e293b;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background-color: #0f172a; /* Dark Navy Blue (Modern Look) */
-  color: #f8fafc; /* Off-White Text */
-  font-family: "Inter", "Segoe UI", sans-serif;
   margin: 0;
-  height: 100vh; /* Full Viewport Height */
-  display: flex;
-  justify-content: center; /* Center Horizontally */
-  align-items: center; /* Center Vertically */
-}
-
-/* PROFILE CARD DESIGN */
-.profile-card {
-  background-color: #1e293b; /* Slightly lighter blue */
-  padding: 2.5rem;
-  border-radius: 16px; /* Rounded corners */
-  text-align: center;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); /* Soft Shadow */
-  max-width: 400px;
-  border: 1px solid #334155; /* Thin border */
-}
-
-/* TYPOGRAPHY */
-h1 {
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
-  color: #38bdf8; /* Light Blue for Name */
-}
-
-.subtitle {
-  color: #94a3b8; /* Grayish text */
-  font-weight: 600;
-  margin-bottom: 1.5rem;
-}
-
-.description {
-  font-size: 0.95rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
-  color: #cbd5e1;
-  margin-bottom: 2rem;
 }
 
-/* SKILLS TAGS */
-.tag {
-  background-color: #334155;
-  color: #67e8f9; /* Cyan text */
-  padding: 6px 12px;
-  border-radius: 20px; /* Pill shape */
-  font-size: 0.85rem;
-  margin: 4px;
-  display: inline-block;
-  border: 1px solid #475569;
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 64px 24px 48px;
 }
 
-/* BUTTON DESIGN */
-.action-btn {
-  margin-top: 1.5rem; /* Space from top */
-  padding: 10px 20px;
-  background-color: #38bdf8; /* Light blue background */
-  color: #0f172a; /* Dark text color */
-  border: none;
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  line-height: 1.15;
+}
+
+.lead {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.links a {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
   border-radius: 8px;
-  font-size: 1rem;
-  font-weight: bold;
-  cursor: pointer; /* Change cursor to pointer on hover */
-  transition: transform 0.2s; /* Smooth transition duration */
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
 }
 
-.action-btn:hover {
-  transform: scale(1.05); /* Scale up by 5% on hover */
-  background-color: #7dd3fc; /* Slightly lighter blue */
+.links a:hover,
+.links a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+section {
+  margin-top: 56px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+}
+
+.card {
+  margin-bottom: 16px;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.card-head a {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.date {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card p {
+  margin: 8px 0 12px;
+  color: var(--muted);
+}
+
+.bullets {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--tag-bg);
+  font-size: 0.85rem;
+}
+
+.footer {
+  margin-top: 64px;
+  color: var(--muted);
+  font-size: 0.85rem;
 }
