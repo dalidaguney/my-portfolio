@@ -1,28 +1,16 @@
-# Personal Portfolio Website 🚀
+# Personal Portfolio Website
 
-This is a personal portfolio website built to showcase my journey as a Full-Stack Developer. It features a responsive design, clean UI, and interactive elements.
+One-page portfolio for Dalida Ceren Güney: projects, experience, skills and contact links.
 
-## 🛠 Technologies Used
+**Live site:** https://dalidaguney.github.io/my-portfolio/
 
-- **HTML5:** Semantic structure.
-- **CSS3:** Flexbox for layout, Dark Mode styling, Hover effects.
-- **JavaScript (ES6):** DOM manipulation, Event Listeners, Dynamic email interaction.
+## Technologies
 
-## 🌟 Features
+- HTML5 with semantic sections
+- CSS3: responsive layout with Flexbox, automatic light and dark mode
 
-- **Responsive Design:** Looks great on desktop and mobile.
-- **Interactive UI:** Hover animations on buttons.
-- **Direct Contact:** Integrated `mailto` function with pre-filled subject line.
-- **Clean Code:** Written with strict naming conventions and English comments.
+No frameworks or build step: the site is served directly by GitHub Pages.
 
-## 🎯 Learning Outcomes
+## Run locally
 
-In this project, I focused on:
-
-1.  Understanding the **Box Model** and **Flexbox** architecture.
-2.  Implementing **DOM Manipulation** logic.
-3.  Practicing **Git & GitHub** workflow for deployment.
-
-## 👨‍💻 Author
-
-**Dalida Güney** - MIS Student & Future Full-Stack Developer
+Open `index.html` in a browser.
