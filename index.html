@@ -18,8 +18,8 @@
         <p class="lead">
           Final-year Management Information Systems student at Haliç University
           (graduating July 2027). I build API integrations, workflow automations
-          and Python backends, and I'm now focusing on connecting LLMs to real
-          business processes.
+          and Python backends, and I connect LLMs to business processes, measured
+          with evaluation sets.
         </p>
         <nav class="links" aria-label="Contact links">
           <a href="mailto:dalidaguneyy@gmail.com">Email</a>
@@ -34,16 +34,22 @@
 
         <article class="card">
           <div class="card-head">
-            <h3>Help Desk Issue Tracker API</h3>
+            <h3>Help Desk API with AI Ticket Triage</h3>
             <a href="https://github.com/dalidaguney/help-desk-issue-tracker">Code</a>
           </div>
           <p>
             REST API for tickets, users and comments with JWT authentication,
-            Argon2 password hashing and role-based access. Automated tests run in
-            GitHub Actions on every push; ships as a non-root Docker image.
+            Argon2 password hashing and role-based access. An LLM reads each new
+            ticket and suggests a category, priority and one-sentence summary,
+            using schema-validated JSON output, retries and a safe fallback.
+          </p>
+          <p>
+            On a 30-ticket hand-labeled evaluation set, prompt iteration raised
+            priority accuracy from 70% to 87% (category 97%). Tests mock the LLM
+            and run in GitHub Actions on every push.
           </p>
           <ul class="tags">
-            <li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>pytest</li><li>Docker</li>
+            <li>Python</li><li>FastAPI</li><li>OpenAI API</li><li>Pydantic</li><li>pytest</li><li>Docker</li>
           </ul>
         </article>
 
